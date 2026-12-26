@@ -54,3 +54,13 @@ What I changed myself: Verified Restart returns to Question 1 with score 0.
 Prompt: Do Step 9 of plan.md only. Change only script.js. Track wrongStreak: reset to 0 on a correct answer and in restart(), add 1 on a wrong answer. When wrongStreak reaches 3, append " 3 wrong in a row — quiz ended." to feedback, change the Next button text to "See result", and go to showResult() when clicked. Explain what you changed in 3 lines.
 AI result: worked
 What I changed myself: Verified 3 wrong answers in a row ends the quiz early and Restart resets wrongStreak.
+
+## Part C: Edge case review
+Prompt: Review script.js. Do NOT rewrite it. List edge cases that could break the quiz, for example clicking an option twice, restarting in the middle, an empty questions array, a question with a wrong correct index. For each one, say what currently happens.
+AI result: worked
+What I changed myself: Tested clicking an option twice and restarting after 3 wrong answers; kept script.js unchanged.
+
+## Part C: README
+Prompt: Write README.md for this Quiz App: what it is, how to run it (open index.html), the files and what each one does, and how to change the questions. Base it only on the files in this folder. Do not invent features.
+AI result: worked
+What I changed myself: Verified every sentence in README.md matches the 7 files in this folder.
