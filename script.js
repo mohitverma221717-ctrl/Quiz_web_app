@@ -78,7 +78,27 @@ function nextStep() {
   current++;
   if (current < questions.length) {
     showQuestion();
+  } else {
+    showResult();
   }
+}
+
+// Step 7: final result
+function resultMessage(points) {
+  if (points >= 4) {
+    return "Excellent";
+  } else if (points >= 2) {
+    return "Good";
+  } else {
+    return "Try again";
+  }
+}
+
+function showResult() {
+  quizEl.hidden = true;
+  resultEl.hidden = false;
+  scoreEl.textContent = score + " / " + questions.length;
+  messageEl.textContent = resultMessage(score);
 }
 
 nextBtn.addEventListener("click", nextStep);

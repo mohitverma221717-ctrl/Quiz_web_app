@@ -39,3 +39,8 @@ What I changed myself: Verified answered flag blocks double clicks and Next butt
 Prompt: Do Step 6 of plan.md only. After an answer, show the Next button. On the last question its text must be "See result". Next goes to the following question. Do not build the result screen yet.
 AI result: worked
 What I changed myself: Confirmed Next stays hidden before answering and says "See result" on question 5.
+
+## Step 7: Final result
+Prompt: Do Step 7 of plan.md only. Write resultMessage(points): 4 or 5 gives "Excellent", 2 or 3 gives "Good", otherwise "Try again". Write showResult(): hide the quiz section, show the result section, show "score / total" and the message.
+AI result: worked
+What I changed myself: Connected else branch in nextStep() to showResult().
