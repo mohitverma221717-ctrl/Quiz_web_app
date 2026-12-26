@@ -68,6 +68,18 @@ function selectAnswer(index) {
     buttons[q.correct].classList.add("correct");
     feedbackEl.textContent = "Wrong. The correct answer is " + letter(q.correct) + ".";
   }
+
+  // Step 6: show the Next button
+  nextBtn.textContent = (current === questions.length - 1) ? "See result" : "Next";
+  nextBtn.hidden = false;
 }
 
+function nextStep() {
+  current++;
+  if (current < questions.length) {
+    showQuestion();
+  }
+}
+
+nextBtn.addEventListener("click", nextStep);
 showQuestion();

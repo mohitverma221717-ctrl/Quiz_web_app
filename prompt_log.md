@@ -34,3 +34,8 @@ What I changed myself: Confirmed option buttons render with A)-D) labels and no 
 Prompt: Do Step 5 of plan.md only. Write selectAnswer(index). It must ignore a second click, disable all option buttons, add 1 to score if correct, mark the chosen button green (correct) or red (wrong), highlight the right answer, and show "Correct!" or "Wrong. The correct answer is X." Do not add the Next button logic yet.
 AI result: worked
 What I changed myself: Verified answered flag blocks double clicks and Next button stays hidden.
+
+## Step 6: Next button and progress
+Prompt: Do Step 6 of plan.md only. After an answer, show the Next button. On the last question its text must be "See result". Next goes to the following question. Do not build the result screen yet.
+AI result: worked
+What I changed myself: Confirmed Next stays hidden before answering and says "See result" on question 5.
