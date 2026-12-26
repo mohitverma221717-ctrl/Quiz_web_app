@@ -9,3 +9,8 @@ What I changed myself: Set topic to Computer Basics Quiz and added rule 6 (3 wro
 Prompt: Read spec.md. Create plan.md that splits the app into 8 small steps. Each step must be testable by opening index.html in the browser. Do NOT write code yet. Wait for me to say "go".
 AI result: worked
 What I changed myself: Added step 9 for the 3-wrong-in-a-row rule from spec.md.
+
+## Step 1: HTML structure
+Prompt: Do Step 1 of plan.md only. Create index.html with: a title, a quiz section (progress, question, options area, feedback line, Next button) and a result section (score, message, Restart button). Hide the Next button and the result section at the start using the hidden attribute. Link style.css and script.js (create both empty). No CSS or JavaScript yet.
+AI result: worked
+What I changed myself: Set heading to "Computer Basics Quiz" to match my topic.
