@@ -101,5 +101,15 @@ function showResult() {
   messageEl.textContent = resultMessage(score);
 }
 
+// Step 8: restart
+function restart() {
+  current = 0;
+  score = 0;
+  resultEl.hidden = true;
+  quizEl.hidden = false;
+  showQuestion();
+}
+
 nextBtn.addEventListener("click", nextStep);
+restartBtn.addEventListener("click", restart);
 showQuestion();

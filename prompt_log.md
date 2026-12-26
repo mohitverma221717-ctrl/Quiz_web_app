@@ -44,3 +44,8 @@ What I changed myself: Confirmed Next stays hidden before answering and says "Se
 Prompt: Do Step 7 of plan.md only. Write resultMessage(points): 4 or 5 gives "Excellent", 2 or 3 gives "Good", otherwise "Try again". Write showResult(): hide the quiz section, show the result section, show "score / total" and the message.
 AI result: worked
 What I changed myself: Connected else branch in nextStep() to showResult().
+
+## Step 8: Restart
+Prompt: Do Step 8 of plan.md only. Write restart(): reset current and score to 0, hide the result, show the quiz, show question 1. Connect it to the Restart button. Keep everything else working.
+AI result: worked
+What I changed myself: Verified Restart returns to Question 1 with score 0.
