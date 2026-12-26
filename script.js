@@ -15,6 +15,7 @@ const questions = [
 let current = 0;
 let score = 0;
 let answered = false;
+let wrongStreak = 0;
 
 const quizEl = document.getElementById("quiz");
 const resultEl = document.getElementById("result");
@@ -61,25 +62,30 @@ function selectAnswer(index) {
 
   if (index === q.correct) {
     score++;
+    wrongStreak = 0;
     buttons[index].classList.add("correct");
     feedbackEl.textContent = "Correct!";
   } else {
+    wrongStreak++;
     buttons[index].classList.add("wrong");
     buttons[q.correct].classList.add("correct");
     feedbackEl.textContent = "Wrong. The correct answer is " + letter(q.correct) + ".";
+    if (wrongStreak >= 3) {
+      feedbackEl.textContent += " 3 wrong in a row — quiz ended.";
+    }
   }
 
-  // Step 6: show the Next button
-  nextBtn.textContent = (current === questions.length - 1) ? "See result" : "Next";
+  // Step 6: show the Next button (Step 9: "See result" on 3 wrong in a row)
+  nextBtn.textContent = (current === questions.length - 1 || wrongStreak >= 3) ? "See result" : "Next";
   nextBtn.hidden = false;
 }
 
 function nextStep() {
   current++;
-  if (current < questions.length) {
-    showQuestion();
-  } else {
+  if (wrongStreak >= 3 || current >= questions.length) {
     showResult();
+  } else {
+    showQuestion();
   }
 }
 
@@ -105,6 +111,7 @@ function showResult() {
 function restart() {
   current = 0;
   score = 0;
+  wrongStreak = 0;
   resultEl.hidden = true;
   quizEl.hidden = false;
   showQuestion();

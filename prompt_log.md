@@ -49,3 +49,8 @@ What I changed myself: Connected else branch in nextStep() to showResult().
 Prompt: Do Step 8 of plan.md only. Write restart(): reset current and score to 0, hide the result, show the quiz, show question 1. Connect it to the Restart button. Keep everything else working.
 AI result: worked
 What I changed myself: Verified Restart returns to Question 1 with score 0.
+
+## Step 9: Own rule (3 wrong answers in a row)
+Prompt: Do Step 9 of plan.md only. Change only script.js. Track wrongStreak: reset to 0 on a correct answer and in restart(), add 1 on a wrong answer. When wrongStreak reaches 3, append " 3 wrong in a row — quiz ended." to feedback, change the Next button text to "See result", and go to showResult() when clicked. Explain what you changed in 3 lines.
+AI result: worked
+What I changed myself: Verified 3 wrong answers in a row ends the quiz early and Restart resets wrongStreak.
