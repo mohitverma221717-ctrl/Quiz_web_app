@@ -45,8 +45,29 @@ function showQuestion() {
     const btn = document.createElement("button");
     btn.className = "option";
     btn.textContent = letter(index) + ") " + text;
+    btn.addEventListener("click", function () { selectAnswer(index); });
     optionsEl.appendChild(btn);
   });
+}
+
+// Step 5: check the answer and keep the score
+function selectAnswer(index) {
+  if (answered) return;
+  answered = true;
+
+  const q = questions[current];
+  const buttons = optionsEl.querySelectorAll(".option");
+  buttons.forEach(function (b) { b.disabled = true; });
+
+  if (index === q.correct) {
+    score++;
+    buttons[index].classList.add("correct");
+    feedbackEl.textContent = "Correct!";
+  } else {
+    buttons[index].classList.add("wrong");
+    buttons[q.correct].classList.add("correct");
+    feedbackEl.textContent = "Wrong. The correct answer is " + letter(q.correct) + ".";
+  }
 }
 
 showQuestion();

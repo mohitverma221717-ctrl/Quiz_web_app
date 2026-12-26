@@ -29,3 +29,8 @@ What I changed myself: Wrote 5 Computer Basics questions with answers A, C, B, D
 Prompt: Do Step 4 of plan.md only. In script.js add variables current, score and answered, get the HTML elements by id, and write showQuestion(). It shows "Question X of 5", the question text, and creates one button per option labelled A), B), C), D). Call showQuestion() when the page loads. No answer checking yet.
 AI result: worked
 What I changed myself: Confirmed option buttons render with A)-D) labels and no click handler yet.
+
+## Step 5: Check the answer
+Prompt: Do Step 5 of plan.md only. Write selectAnswer(index). It must ignore a second click, disable all option buttons, add 1 to score if correct, mark the chosen button green (correct) or red (wrong), highlight the right answer, and show "Correct!" or "Wrong. The correct answer is X." Do not add the Next button logic yet.
+AI result: worked
+What I changed myself: Verified answered flag blocks double clicks and Next button stays hidden.
