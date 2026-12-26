@@ -14,3 +14,8 @@ What I changed myself: Added step 9 for the 3-wrong-in-a-row rule from spec.md.
 Prompt: Do Step 1 of plan.md only. Create index.html with: a title, a quiz section (progress, question, options area, feedback line, Next button) and a result section (score, message, Restart button). Hide the Next button and the result section at the start using the hidden attribute. Link style.css and script.js (create both empty). No CSS or JavaScript yet.
 AI result: worked
 What I changed myself: Set heading to "Computer Basics Quiz" to match my topic.
+
+## Step 2: CSS styling
+Prompt: Do Step 2 of plan.md only. Write style.css: centered white card on a light background, max width 520px, rounded corners, a soft shadow, big readable text. Style option buttons with a border and a hover effect. Add classes .correct (green) and .wrong (red) for option buttons, and a .primary button style. Do not change index.html or script.js.
+AI result: worked
+What I changed myself: Kept [hidden] { display: none !important; } and verified only style.css changed.
