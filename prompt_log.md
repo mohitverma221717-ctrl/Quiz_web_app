@@ -24,3 +24,8 @@ What I changed myself: Kept [hidden] { display: none !important; } and verified 
 Prompt: Do Step 3 of plan.md only. In script.js create a const array "questions" with 5 objects about Computer Basics. Each object has: text, options (array of 4 strings) and correct (index 0 to 3). Do not write any other code.
 AI result: worked
 What I changed myself: Wrote 5 Computer Basics questions with answers A, C, B, D, B.
+
+## Step 4: Show one question
+Prompt: Do Step 4 of plan.md only. In script.js add variables current, score and answered, get the HTML elements by id, and write showQuestion(). It shows "Question X of 5", the question text, and creates one button per option labelled A), B), C), D). Call showQuestion() when the page loads. No answer checking yet.
+AI result: worked
+What I changed myself: Confirmed option buttons render with A)-D) labels and no click handler yet.
