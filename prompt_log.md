@@ -19,3 +19,8 @@ What I changed myself: Set heading to "Computer Basics Quiz" to match my topic.
 Prompt: Do Step 2 of plan.md only. Write style.css: centered white card on a light background, max width 520px, rounded corners, a soft shadow, big readable text. Style option buttons with a border and a hover effect. Add classes .correct (green) and .wrong (red) for option buttons, and a .primary button style. Do not change index.html or script.js.
 AI result: worked
 What I changed myself: Kept [hidden] { display: none !important; } and verified only style.css changed.
+
+## Step 3: Questions data
+Prompt: Do Step 3 of plan.md only. In script.js create a const array "questions" with 5 objects about Computer Basics. Each object has: text, options (array of 4 strings) and correct (index 0 to 3). Do not write any other code.
+AI result: worked
+What I changed myself: Wrote 5 Computer Basics questions with answers A, C, B, D, B.
